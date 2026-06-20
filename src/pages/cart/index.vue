@@ -1,0 +1,1 @@
+<template><view class="page"><view class="card"><view class="title">购物车</view><view class="desc">预留购物车商品、数量调整、金额汇总和提交订单按钮。</view></view></view></template><style scoped>.page{padding:24rpx}.card{padding:32rpx;border-radius:24rpx;background:#fff}.title{font-size:34rpx;font-weight:700}.desc{margin-top:16rpx;color:#6b7280}</style>

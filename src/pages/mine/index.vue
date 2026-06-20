@@ -1,0 +1,1 @@
+<template><view class="page"><view class="profile"><view class="name">演示客户</view><view class="desc">预留账户资料、收货地址、账款信息与联系客服入口。</view></view></view></template><style scoped>.page{padding:24rpx}.profile{padding:32rpx;border-radius:24rpx;background:#fff}.name{font-size:34rpx;font-weight:700}.desc{margin-top:16rpx;color:#6b7280}</style>

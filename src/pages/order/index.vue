@@ -1,0 +1,1 @@
+<template><view class="page"><view class="card"><view class="title">订单列表</view><view class="desc">预留待付款、待发货、已完成等标签页与订单卡片。</view></view></view></template><style scoped>.page{padding:24rpx}.card{padding:32rpx;border-radius:24rpx;background:#fff}.title{font-size:34rpx;font-weight:700}.desc{margin-top:16rpx;color:#6b7280}</style>
